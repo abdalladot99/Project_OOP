@@ -1,0 +1,15 @@
+C:\Users\engab\Downloads\Console_App_ITI\ConsoleAppITI07\bin\Debug\net5.0\ConsoleAppITI07.exe
+C:\Users\engab\Downloads\Console_App_ITI\ConsoleAppITI07\bin\Debug\net5.0\ConsoleAppITI07.deps.json
+C:\Users\engab\Downloads\Console_App_ITI\ConsoleAppITI07\bin\Debug\net5.0\ConsoleAppITI07.runtimeconfig.json
+C:\Users\engab\Downloads\Console_App_ITI\ConsoleAppITI07\bin\Debug\net5.0\ConsoleAppITI07.runtimeconfig.dev.json
+C:\Users\engab\Downloads\Console_App_ITI\ConsoleAppITI07\bin\Debug\net5.0\ConsoleAppITI07.dll
+C:\Users\engab\Downloads\Console_App_ITI\ConsoleAppITI07\bin\Debug\net5.0\ConsoleAppITI07.pdb
+C:\Users\engab\Downloads\Console_App_ITI\ConsoleAppITI07\obj\Debug\net5.0\ConsoleAppITI07.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\engab\Downloads\Console_App_ITI\ConsoleAppITI07\obj\Debug\net5.0\ConsoleAppITI07.AssemblyInfoInputs.cache
+C:\Users\engab\Downloads\Console_App_ITI\ConsoleAppITI07\obj\Debug\net5.0\ConsoleAppITI07.AssemblyInfo.cs
+C:\Users\engab\Downloads\Console_App_ITI\ConsoleAppITI07\obj\Debug\net5.0\ConsoleAppITI07.csproj.CoreCompileInputs.cache
+C:\Users\engab\Downloads\Console_App_ITI\ConsoleAppITI07\obj\Debug\net5.0\ConsoleAppITI07.dll
+C:\Users\engab\Downloads\Console_App_ITI\ConsoleAppITI07\obj\Debug\net5.0\refint\ConsoleAppITI07.dll
+C:\Users\engab\Downloads\Console_App_ITI\ConsoleAppITI07\obj\Debug\net5.0\ConsoleAppITI07.pdb
+C:\Users\engab\Downloads\Console_App_ITI\ConsoleAppITI07\obj\Debug\net5.0\ConsoleAppITI07.genruntimeconfig.cache
+C:\Users\engab\Downloads\Console_App_ITI\ConsoleAppITI07\obj\Debug\net5.0\ref\ConsoleAppITI07.dll
